@@ -1,0 +1,26 @@
+[package]
+name = "iconogram-wasm"
+version = "1.0.0"
+edition = "2021"
+description = "The original 1996 nonogram Macintosh game in your browser"
+license = "MIT"
+publish = false
+
+[lib]
+name = "iconogram"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+beige = { version = "0.1.1", features = ["code"] }
+
+[build-dependencies]
+beige = { version = "0.1.1", features = ["fetch"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+codegen-units = 1
+
+[profile.test]
+opt-level = 3

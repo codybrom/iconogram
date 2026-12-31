@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iconogram</title>
+<style>
+	html, body { height: 100%; margin: 0; background: #000; overflow: hidden }
+	body { font: 16px system-ui; color: #fff }
+	canvas { display: block; touch-action: none; user-select: none; -webkit-user-select: none; outline: 0 }
+</style>
+<canvas id="screen" tabindex="0" aria-label="Iconogram, a picture puzzle game"></canvas>
+<script type="module">
+import { run } from "./beige.js"
+run({ canvas: document.getElementById("screen"), program: "iconogram.wasm", key: "Iconogram Preferences" })
+</script>
+</html>
