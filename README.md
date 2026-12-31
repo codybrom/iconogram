@@ -1,6 +1,6 @@
 # Iconogram
 
-<a href="https://codybrom.github.io/iconogram/"><img src="cover.gif" width="512" alt="Iconogram being played: a picture puzzle is solved square by square and turns out to be a small Macintosh"></a>
+<a href="https://codybrom.github.io/iconogram/"><img src="wasm/web/cover.gif" width="512" alt="Iconogram being played: a picture puzzle is solved square by square and turns out to be a small Macintosh"></a>
 
 **[Play it in your browser](https://codybrom.github.io/iconogram/)**
 
