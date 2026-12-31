@@ -44,9 +44,9 @@ checksum = "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5"
 
 [[package]]
 name = "beige"
-version = "0.1.1"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6613e8b8821961be3d8df5aea8f345b8cb04c68afc30fcbc20fa125b5c12bd37"
+checksum = "ea732f9d78ecfd48bea064f684535069c5e64dc7160aa2d3cc06b7171c37bccf"
 dependencies = [
  "core68k",
  "mac-encoding",

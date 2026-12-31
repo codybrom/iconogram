@@ -1,5 +1,9 @@
 # Iconogram
 
+<a href="https://codybrom.github.io/iconogram/"><img src="cover.gif" width="512" alt="Iconogram being played: a picture puzzle is solved square by square and turns out to be a small Macintosh"></a>
+
+**[Play it in your browser](https://codybrom.github.io/iconogram/)**
+
 Iconogram is a picture puzzle game for the Macintosh, similar to games like Mario's Picross. The game was made by a small team calling themselves Pushpin Software, but were really just a few coworkers who made it in their spare time. They finished the game just before Christmas 1996, but it never had a real commercial release and aside from some friends and family, almost no one has ever played it. Aside from Iconogram, the Pushpin team never made anything else and just went back to writing internal software at work until they eventually moved on to other things.
 
 In 2026, the only known floppies containing the game and its source code were given to me as a gift, along with the rights from its creators with one condition: I should finally give it a proper release for its 30th anniversary.

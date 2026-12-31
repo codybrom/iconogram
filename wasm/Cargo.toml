@@ -11,10 +11,10 @@ name = "iconogram"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-beige = { version = "0.1.1", features = ["code"] }
+beige = { version = "0.1.2", features = ["code"] }
 
 [build-dependencies]
-beige = { version = "0.1.1", features = ["fetch"] }
+beige = { version = "0.1.2", features = ["fetch"] }
 
 [profile.release]
 opt-level = "s"
